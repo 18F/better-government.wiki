@@ -99,6 +99,8 @@ It’s really difficult to innovate in the Federal government. To make matters w
 Mindset: a [set](https://en.wikipedia.org/wiki/Set_(mathematics)) of assumptions, methods, or notations held by one or more people or groups of people that is so established that it creates a powerful incentive within these people or groups to continue to adopt or accept prior behaviors, choices, or tools.
 
 ## What’s the change that needs to occur?
+
+### Culture
 | **From** | **To** | **Notes** |
 | --- | --- | --- |
 | **Fixed:** abilities are mostly innate and interpret failure as the lack of necessary basic abilities | **Growth** : abilities can be acquired provided you invest effort or study | Carol Dweck |
@@ -111,7 +113,7 @@ Mindset: a [set](https://en.wikipedia.org/wiki/Set_(mathematics)) of assumptions
 | Driven by politics/other priorities | Measuring goals and ROI on agency level (Data-Driven) |   |
 | Meetings upon meetings | Action (small things and show progress) |   |
 
-Individual
+### Individual
 
 | **From** | **To** | **Notes** |
 | --- | --- | --- |
@@ -136,7 +138,7 @@ Individual
 | Acting without feeling | Trusting intuition/conscience |   |
 | Believe in past experience | Embrace ambiguity |   |
 
-Team?
+### Team?
 
 | **From** | **To** | **Notes** |
 | --- | --- | --- |
