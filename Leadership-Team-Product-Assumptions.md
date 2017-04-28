@@ -1,49 +1,49 @@
 # Business Assumptions
 
-I believe my customers have a need to:
+1 I believe my customers have a need to:
 * 
 
-I believe these needs can be solved with:
+2 I believe these needs can be solved with:
 *
  
-I believe my initial customers are (or will be):
+3 I believe my initial customers are (or will be):
 *
  
-I believe the #1 value a customer wants to get out of my service is:
+4 I believe the #1 value a customer wants to get out of my service is:
 *
 
-I believe the customer can also get these additional benefits:
+5 I believe the customer can also get these additional benefits:
 *
 
-I believe I will acquire the majority of my customers through:
+6 I believe I will acquire the majority of my customers through:
 *
 
-I believe my biggest product risk is:
+7 I believe my biggest product risk is:
 *
 
-We will solve this through:
+8 We will solve this through:
 *
 
-What other assumptions do we have that, if proven false, will cause our project to fail?
+9 What other assumptions do we have that, if proven false, will cause our project to fail?
 *
 
 
 
 # User Assumptions
 
-Who is the user?
+1 Who is the user?
 *
 
-What problems does our product solve?
+2 What problems does our product solve?
 *
 
-When and how is our product used?
+3 When and how is our product used?
 *
 
-What features are important?
+4 What features are important?
 *
 
-How should our product look and behave?
+5 How should our product look and behave?
 *
 
 
