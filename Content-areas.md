@@ -2,16 +2,20 @@
 * Places: Data Cabinet (cross-agency, our of Executive Office of the President); GSA TTS Data + Analytics team (Data.gov, Digital Analytics Program)
 * People: John Rigg, ED Data Cabinet; Trey Bradley (GSA) + Kimya Lee (OPM), Co-Chairs of the Data Analytics Working Group
 
-Agile/Lean: increasing awareness of the Lean Startup philosophy and Agile methodologies, which have proven—in the private and public sector—to increase team efficiency and customer satisfaction while reducing project risk and cost.
+# Digital Gov Communities of Practice
+
+## Agile/Lean: 
+increasing awareness of the Lean Startup philosophy and Agile methodologies, which have proven—in the private and public sector—to increase team efficiency and customer satisfaction while reducing project risk and cost.
 
 - 350 memberships
 - To join, email the Listserv with no subject line and &quot;subscribe agile-lean-cop&quot; in the body
 
-Artificial Intelligence for Citizen Services: analyzing and developing Artificial Intelligence capabilities to improve performance and accessibility of citizen services.
+## Artificial Intelligence for Citizen Services
+: analyzing and developing Artificial Intelligence capabilities to improve performance and accessibility of citizen services.
 
 - To join, email the AI Listserv
 
-BusinessUSA: growing America&#39;s business and exports.
+## BusinessUSA: growing America&#39;s business and exports.
 
 - 150 memberships
 - To join, email David Kaufmann with &quot;Join BusinessUSA Community&quot; in the subject
